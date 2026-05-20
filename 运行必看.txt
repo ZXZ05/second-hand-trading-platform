@@ -1,0 +1,31 @@
+
+1、访问地址和账号密码
+访问地址：http://localhost:8081
+
+系统管理员账号：11
+密码：123123
+
+普通用户账号：18777777777
+密码：123456
+
+2、运行环境
+运行环境
+开发工具：IDEA
+数据库：MySQL8.0
+数据库管理工具：Navicat10以上版本
+环境配置软件： JDK1.8+Maven3.6.3
+前端Nodejs：16
+
+3、注意事项
+样例图片导入：
+默认情况是将 pic.zip 压缩文件解压到D盘中，即D :/pic
+具体可以参见 src\main\resources\application.yml  中的本地图片地址配置
+
+项目开发工具+搭建环境+运行教程：https://kdocs.cn/l/ccPPioaOQ6qy
+
+
+
+
+
+
+
